@@ -1,7 +1,7 @@
 mock==4.0.3
 nose2[coverage_plugin]==0.12.0
 cov-core==1.15.0
-black==22.10.0
+black==26.3.1
 pylint==2.15.8
 splinter==0.18.1
 selenium==4.7.2
@@ -18,5 +18,5 @@ myst-parser==0.18.1
 linuxdoc==20221127
 aiounittest==1.4.2
 yamllint==1.28.0
-wlc==1.13
+wlc==2.0.0
 coloredlogs==15.0.1
